@@ -3,7 +3,7 @@ import { useState } from "react";
 import Ledgercontext from './Ledgercontext'
 
 let Datacontext = (props) => {
-    const host = "http://localhost:5001"
+    const host = "https://budget-tracker-backend-svsx.onrender.com"
 
     const [ledgers, setledgers] = useState([]);
 
